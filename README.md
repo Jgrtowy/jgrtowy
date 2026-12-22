@@ -12,10 +12,10 @@
 <a href="https://discord.com/users/304961013202288651"><img src="https://skillicons.dev/icons?i=discord"/></a>
 <a href="https://twitter.com/jgrtowy"><img src="https://skillicons.dev/icons?i=twitter"/></a>
 <a href="https://linkedin.com/in/dawidgul"><img src="https://skillicons.dev/icons?i=linkedin"/></a><br/>
-<h3><a href="mailto:contact@jgrtowy.xyz">contact@jgrtowy.xyz</a></h3>
+<h3><a href="mailto:contact@jgrtowy.dev">contact@jgrtowy.dev</a></h3>
 </div>
 
 <h2 align="center">⭐ Featured projects ⭐</h2>
-<h3 align="center"><a href="https://github.com/Jgrtowy/aniwheel">Aniwheel 🍀</a> | <a href="https://github.com/Jgrtowy/tomochan">Tomochan 🌸</a> | <a href="https://github.com/Jgrtowy/jgrtowy.xyz">Astro website 🚀</a>
+<h3 align="center"><a href="https://github.com/Jgrtowy/wheel.moe">wheel.moe 🍀</a> | <a href="https://github.com/Jgrtowy/tomo-chan">Tomo-chan 🌸</a> | <a href="https://github.com/Jgrtowy/website">Astro website 🚀</a>
 </h3>
 </div>
